@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Money Bag Game 2027</title>
+<style>
+body{
+ margin:0;background:#160d08;color:#ffd66b;
+ font-family:Arial;text-align:center;
+}
+header{padding:20px;background:#281509;
+ border-bottom:3px solid gold}
+h1{font-size:25px}
+.balance{background:#38200c;padding:18px;
+ margin:18px;border:2px solid gold;border-radius:15px}
+.chest{font-size:110px;margin:30px}
+button{background:linear-gradient(#ffdc62,#a94c00);
+ color:#2b1200;font-size:19px;font-weight:bold;
+ padding:15px 28px;border:3px solid gold;
+ border-radius:15px;margin:8px}
+.info{color:white;padding:15px}
+</style>
+</head>
+<body>
+<header>
+<h1>💰 MONEY BAG GAME 2027</h1>
+</header>
+<div class="balance">
+<h2>MY BALANCE</h2>
+<h1 id="balance">1000 MMK (DEMO)</h1>
+</div>
+<div class="chest">🎁</div>
+<h2>Treasure Chest</h2>
+<button onclick="play()">OPEN CHEST</button>
+<div class="info" id="result">
+ကစားရန် ခလုတ်နှိပ်ပါ။
+</div>
+<button onclick="alert('Demo only')">DEPOSIT</button>
+<button onclick="alert('Demo only')">WITHDRAW</button>
+<script>
+let balance=1000;
+function play(){
+ let prize=Math.floor(Math.random()*500)+1;
+ balance+=prize;
+ document.getElementById('balance').innerText=
+ balance+' Demo Coins';
+ document.getElementById('result').innerText=
+ '🎉 Congratulations! '+prize+' Demo Coins ရရှိပါပြီ။';
+}
+</script>
+</body>
+</html>
